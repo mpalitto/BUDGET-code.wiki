@@ -1,6 +1,7 @@
 ## ADDING A NEW PAGE
 from IONIC CLI:
-``ionic generate page <page name>```
+
+```ionic generate page <page name>```
 
 ### LAZY LOADING
 Usually MODULES are imported and declared in the ```src/app/app.modues.ts```
