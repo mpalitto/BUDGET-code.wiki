@@ -13,3 +13,6 @@ He will able to enter the emails of ppl to invite and by pressing the SEND butto
 
 NOTE: the INVITATION EMAIL is sent to inform the recipient of the invitation in case he/she doesn't have the APP installed yet. Once the user install the APP and logs-in, the APP request for any invitation to the HUB.
 
+By selecting the group the list of the current members is shown and members can also be removed from group.
+
+When a member is removed should be given an explanation (a pop up which ask to enter the motivation).
