@@ -1,0 +1,15 @@
+When the user opens the APP will need to login if not already.
+
+email, password and group will need to be entered.
+
+group will be a selection between the groups he belongs to with the default one showing or blank if no group.
+
+## INVITATION PAGE 
+When the user logs in, he can create a new GROUP and/or send INVITATIONs to others within the INVITATION PAGE.
+
+He will need to select a group from the drop down list or select a NEW GROUP. NOTE: only the groups where he is ADMIN will show in the list.
+
+He will able to enter the emails of ppl to invite and by pressing the SEND button and INVITATION EMAIL will be sent as well as an invitation to the HUB.
+
+NOTE: the INVITATION EMAIL is sent to inform the recipient of the invitation in case he/she doesn't have the APP installed yet. Once the user install the APP and logs-in, the APP request for any invitation to the HUB.
+
