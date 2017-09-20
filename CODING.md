@@ -8,7 +8,7 @@ Usually MODULES are imported and declared in the ```src/app/app.modues.ts```
 
 PAGES are IONIC modules, thus every time a page is added or removed the ```app.module.ts``` file as well as other pages will need to be edited.
 
-LAZY LOADING allows to keep all the files within the PAGE directory.
+LAZY LOADING allows to keep all the declaration files within the PAGE directory.
 
 Follow the instructions on how to make a PAGE an NgModule: http://blog.ionic.io/ionic-and-lazy-loading-pt-1/
 
