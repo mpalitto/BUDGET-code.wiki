@@ -7,7 +7,7 @@ group will be a selection between the groups he belongs to with the default one 
 ## INVITATION PAGE 
 When the user logs in, he can create a new GROUP and/or send INVITATIONs to others within the INVITATION PAGE.
 
-He will need to select a group from the drop down list or select a NEW GROUP. NOTE: only the groups where he is ADMIN will show in the list.
+He will need to select a group from the drop down list or select a ADD NEW for creating a new one. NOTE: only the groups where he is ADMIN will show in the list.
 
 He will able to enter the emails of ppl to invite and by pressing the SEND button and INVITATION EMAIL will be sent as well as an invitation to the HUB.
 
@@ -16,3 +16,7 @@ NOTE: the INVITATION EMAIL is sent to inform the recipient of the invitation in 
 By selecting the group the list of the current members is shown and members can also be removed from group.
 
 When a member is removed should be given an explanation (a pop up which ask to enter the motivation).
+## GROUPs/MEMBERs TABLE
+|GROUP ID(Primary Key)|GROUP NAME|EMAIL|MEMBER NICK NAME|PRIVILEGE|SCORE|
+
+NOTE: GROUP ID is derived EMAIL of group creator + GROUP-NAME where GROUP-NAME is GROUP NAME with the spaces " " replaced by the minus sign "-"
