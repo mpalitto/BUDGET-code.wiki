@@ -1,8 +1,21 @@
 When the user opens the APP will need to login if not already.
 
-email, password and group will need to be entered.
+email, password will need to be entered.
 
-group will be a selection between the groups he belongs to with the default one showing or blank if no group.
+## TOP BAR
+When the user logs-in, the default group will be selected and shown on the TOP BAR as the selected one from dorp down list.
+Switching group will be as easy as select an existing one from the drop down list.
+
+At the other end of the TOP BAR will be the user name with a drop down list which will give the option to log-out.
+
+## USER SETTINGS PAGE
+User nick name, email, password and default group can be edited from this page
+
+## USERs SETTINGS TABLE
+|email|nick name|password|default group|
+|-----|---------|--------|-------------|
+|m@a.c|  Marco  |   123  |White Family |
+|w@b.c|  Wife   |   345  |White Family |
 
 ## INVITATION PAGE 
 When the user logs in, he can create a new GROUP and/or send INVITATIONs to others within the INVITATION PAGE.
