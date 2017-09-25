@@ -12,11 +12,10 @@ At the other end of the TOP BAR will be the user name with a drop down list whic
 User nick name, email, password and default group can be edited from this page
 
 ## USERs SETTINGS TABLE
-|email|nick name|password|default group|
-|-----|---------|--------|-------------|
-|m@a.c|  Marco  |   123  |White Family |
-|w@b.c|  Wife   |   345  |White Family |
-
+|email|nick name|default groupID|default groupName|password|
+|-----|---------|---------------|-----------------|--------|
+|m@a.c|  Marco  | m@a.c-White-Family |White Family | 123 |
+|w@b.c|  Wife   | m@a.c-White-Family |White Family | 456 |
 ## INVITATION PAGE 
 When the user logs in, he can create a new GROUP and/or send INVITATIONs to others within the INVITATION PAGE.
 
