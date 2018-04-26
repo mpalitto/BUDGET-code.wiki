@@ -10,9 +10,13 @@ We want to provide an effective tool to members of a family (or in general a gro
 The APP should be very easy and intuitive to use for the masses but also powerful enough for the expert user.
 
 Managing a group of ppl finances means:
+
 a. plan the spending (BUDGETING)
+
 b. recording the TRANSACTIONS
+
 c. verify that the spending plan has been followed (MONITORING) 
 
 Planning will address the questions 2 and 3
-transaction recording and monitoring will address question 1
+
+Transaction recording and monitoring will address question 1
