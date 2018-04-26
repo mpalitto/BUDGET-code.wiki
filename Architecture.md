@@ -1,14 +1,13 @@
-When the user opens the APP will need to login if not already.
-
-email, password will need to be entered.
+When a user opens the APP will need to login by entering email and password.
 
 ## TOP BAR
-When the user logs-in, the default group will be selected and shown on the TOP BAR as the selected one from dorp down list.
-Switching group will be as easy as select an existing one from the drop down list.
+When the user logs-in, the TOP BAR will show the GROUP drop down list with the default.
 
-At the other end of the TOP BAR will be the user name with a drop down list which will give the option to log-out.
+Selecting from the GROUP drop down list will select the group to be shown.
 
-## USER SETTINGS PAGE
+Selecting the logout from GROUP drop-down list will logout the user from app.
+
+## USER PROFILE PAGE
 User nick name, email, password and default group can be edited from this page
 
 ## USERs SETTINGS TABLE
