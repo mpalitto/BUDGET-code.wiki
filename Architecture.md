@@ -1,11 +1,28 @@
 When a user opens the APP will need to login by entering email and password.
 
+## APP LAYOUT
+The screen will have a navigation TOP BAR and APP page for the rest of the screen.
+
+
 ## TOP BAR
-After the user logs-in, the TOP BAR will show the GROUP drop down list with the default group already selected.
+There are 2 drop down list: GROUP and NAV
+After the user logs-in, the TOP BAR will show the GROUP drop down list with the default group already selected, and the NAV to the SUMMERY PAGE selected.
 
 Selecting from the GROUP drop down list will select the group data to be shown.
 
-Selecting the logout from GROUP drop-down list will logout the user from app.
+Selecting the logout from NAV drop-down list will logout the user from app.
+
+## SUMMERY PAGE
+Wants to give an overall status of the GROUP.
+* health rating (1 - 10 with 10 good)
+* activity list since last time
+* spent/budget
+
+## TRANSACTION PAGE
+transactions' list ordered by date with expenses amont, category, %budget, who did the expense.
+
+## BUDGET PAGE
+create/edit budget tree
 
 ## USER PROFILE PAGE
 User nick name, email, password and default group can be edited from this page.
