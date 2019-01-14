@@ -1,32 +1,37 @@
 When a user opens the APP will need to login by entering email and password.
 
 ## TOP BAR
-When the user logs-in, the TOP BAR will show the GROUP drop down list with the default.
+After the user logs-in, the TOP BAR will show the GROUP drop down list with the default group already selected.
 
-Selecting from the GROUP drop down list will select the group to be shown.
+Selecting from the GROUP drop down list will select the group data to be shown.
 
 Selecting the logout from GROUP drop-down list will logout the user from app.
 
 ## USER PROFILE PAGE
-User nick name, email, password and default group can be edited from this page
+User nick name, email, password and default group can be edited from this page.
+It shows the group list
+It will be possible to remove itself from groups where he is not ADMIN or where he is ADMIN but there is at least another ADMIN for the group or there are no other members.
+
 
 ## USERs SETTINGS TABLE
-|email|nick name|default groupID|default groupName|password|
-|-----|---------|---------------|-----------------|--------|
-|m@a.c|  Marco  | m@a.c-White-Family |White Family | 123 |
-|w@b.c|  Wife   | m@a.c-White-Family |White Family | 456 |
-## INVITATION PAGE 
-When the user logs in, he can create a new GROUP and/or send INVITATIONs to others within the INVITATION PAGE.
+|email|nick name|--default groupID---|default grpName| pwd |
+|-----|---------|--------------------|---------------|-----|
+|m@a.c|  Marco  | m@a.c-White-Family |  White Family | 123 |
+|w@b.c|  Wife   | m@a.c-White-Family |  White Family | 456 |
 
-He will need to select a group from the drop down list or select a ADD NEW for creating a new one. NOTE: only the groups where he is ADMIN will show in the list.
+## GROUP ADMIN PAGE 
+When the user logs in, he can create a new GROUP and/or send INVITATIONs to others using the INVITATION PAGE.
 
-He will able to enter the emails of ppl to invite and by pressing the SEND button and INVITATION EMAIL will be sent as well as an invitation to the HUB.
+He will need to select an existing group from the drop down list OR select a ADD NEW for creating a new group. NOTE: only the groups where the user is ADMIN will show in the list.
 
-NOTE: the INVITATION EMAIL is sent to inform the recipient of the invitation in case he/she doesn't have the APP installed yet. Once the user install the APP and logs-in, the APP request for any invitation to the HUB.
+The user will be able to enter emails of ppl to invite, and by pressing the SEND button, INVITATION EMAILs will be sent as well as invitation messages to the HUB.
 
-By selecting the group the list of the current members is shown and members can also be removed from group.
+NOTE: the INVITATION EMAIL is sent to inform the recipient of the invitation in case he/she doesn't have the APP installed yet. Every time the user logs-in, the APP requests for any invitation to the HUB and warns the user if any are available.
 
-When a member is removed should be given an explanation (a pop up which ask to enter the motivation).
+When the group is selected the list of the current members is shown, members can also be removed from group.
+
+When a member is removed should be given a motivation (a pop up which ask to enter the motivation).
+
 ## GROUPs/MEMBERs TABLE
 |GROUP ID(Primary Key)|GROUP NAME|EMAIL|MEMBER NICK NAME|PRIVILEGE|SCORE|
 |---------------------|----------|-----|----------------|---------|-----|
@@ -35,7 +40,7 @@ When a member is removed should be given an explanation (a pop up which ask to e
 | john.email@domainXYZ.com-Soccer-Team|Soccer Team|john.email@domainXYZ.com|John Kennedy|admin|9|
 | john.email@domainXYZ.com-Soccer-Team|Soccer Team|marco.email@domainX.com|Marco White|admin|7|
 
-NOTE: GROUP ID is derived EMAIL of group creator + GROUP-NAME where GROUP-NAME is GROUP NAME with the spaces " " replaced by the minus sign "-"
+NOTE: GROUP ID is derived from the EMAIL of the group creator + GROUP-NAME where GROUP-NAME is GROUP NAME with the spaces " " replaced by the minus sign "-"
 
 In the table above it shows MARCO WHITE GROUPs/MEMBERs TABLE:
 * Marco is part of 2 groups (**White Family** and **Soccer Team**)
